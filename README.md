@@ -43,7 +43,7 @@ I'm actively learning:
 ---
 
 ## 📫 Connect with Me
-- [Linkedin](https://www.linkedin.com/in/abemelek-samson/)
+
 - [Email](mailto:abemelek65@gmail.com)
 
 ---
